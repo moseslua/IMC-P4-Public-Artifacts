@@ -1,0 +1,1342 @@
+[
+  {
+    "config": {
+      "inventory_penalty": 0.0005,
+      "pnl_scale": 1000,
+      "flow_window": 50,
+      "net_arch": [
+        128,
+        128
+      ],
+      "learning_rate": 1.4976377786719033e-05,
+      "n_steps": 512,
+      "batch_size": 128,
+      "n_epochs": 5,
+      "gamma": 0.995,
+      "gae_lambda": 0.99,
+      "clip_range": 0.1,
+      "ent_coef": 0.08484620712911192,
+      "total_timesteps": 100000,
+      "eval_episodes": 10,
+      "product": "MICROCHIP_CIRCLE"
+    },
+    "mean_pnl": -54916.0,
+    "std_pnl": 0.0,
+    "pnls": [
+      "-54916.0",
+      "-54916.0",
+      "-54916.0",
+      "-54916.0",
+      "-54916.0",
+      "-54916.0",
+      "-54916.0",
+      "-54916.0",
+      "-54916.0",
+      "-54916.0"
+    ],
+    "train_time": 11.860048055648804,
+    "seed": 42
+  },
+  {
+    "config": {
+      "inventory_penalty": 0.05,
+      "pnl_scale": 100,
+      "flow_window": 5,
+      "net_arch": [
+        64,
+        64
+      ],
+      "learning_rate": 3.088756750799271e-05,
+      "n_steps": 512,
+      "batch_size": 256,
+      "n_epochs": 3,
+      "gamma": 0.995,
+      "gae_lambda": 0.99,
+      "clip_range": 0.3,
+      "ent_coef": 0.0014923739692858614,
+      "total_timesteps": 100000,
+      "eval_episodes": 10,
+      "product": "MICROCHIP_CIRCLE"
+    },
+    "mean_pnl": 5669.0,
+    "std_pnl": 0.0,
+    "pnls": [
+      "5669.0",
+      "5669.0",
+      "5669.0",
+      "5669.0",
+      "5669.0",
+      "5669.0",
+      "5669.0",
+      "5669.0",
+      "5669.0",
+      "5669.0"
+    ],
+    "train_time": 9.441407203674316,
+    "seed": 43
+  },
+  {
+    "config": {
+      "inventory_penalty": 0.0001,
+      "pnl_scale": 1000,
+      "flow_window": 10,
+      "net_arch": [
+        128,
+        128
+      ],
+      "learning_rate": 5.4923011746960124e-05,
+      "n_steps": 2048,
+      "batch_size": 64,
+      "n_epochs": 5,
+      "gamma": 0.995,
+      "gae_lambda": 0.95,
+      "clip_range": 0.3,
+      "ent_coef": 0.001092230289296806,
+      "total_timesteps": 100000,
+      "eval_episodes": 10,
+      "product": "MICROCHIP_CIRCLE"
+    },
+    "mean_pnl": -13421.0,
+    "std_pnl": 0.0,
+    "pnls": [
+      "-13421.0",
+      "-13421.0",
+      "-13421.0",
+      "-13421.0",
+      "-13421.0",
+      "-13421.0",
+      "-13421.0",
+      "-13421.0",
+      "-13421.0",
+      "-13421.0"
+    ],
+    "train_time": 14.130022048950195,
+    "seed": 44
+  },
+  {
+    "config": {
+      "inventory_penalty": 0.005,
+      "pnl_scale": 10000,
+      "flow_window": 5,
+      "net_arch": [
+        32,
+        32
+      ],
+      "learning_rate": 5.742985545717595e-05,
+      "n_steps": 1024,
+      "batch_size": 64,
+      "n_epochs": 3,
+      "gamma": 0.95,
+      "gae_lambda": 0.99,
+      "clip_range": 0.1,
+      "ent_coef": 0.0015862082746013026,
+      "total_timesteps": 100000,
+      "eval_episodes": 10,
+      "product": "MICROCHIP_CIRCLE"
+    },
+    "mean_pnl": 21751.0,
+    "std_pnl": 0.0,
+    "pnls": [
+      "21751.0",
+      "21751.0",
+      "21751.0",
+      "21751.0",
+      "21751.0",
+      "21751.0",
+      "21751.0",
+      "21751.0",
+      "21751.0",
+      "21751.0"
+    ],
+    "train_time": 10.016561031341553,
+    "seed": 45
+  },
+  {
+    "config": {
+      "inventory_penalty": 0.001,
+      "pnl_scale": 5000,
+      "flow_window": 50,
+      "net_arch": [
+        64,
+        64
+      ],
+      "learning_rate": 1.4580038968740404e-05,
+      "n_steps": 1024,
+      "batch_size": 64,
+      "n_epochs": 3,
+      "gamma": 0.99,
+      "gae_lambda": 0.9,
+      "clip_range": 0.1,
+      "ent_coef": 0.003695733033434053,
+      "total_timesteps": 100000,
+      "eval_episodes": 10,
+      "product": "MICROCHIP_CIRCLE"
+    },
+    "mean_pnl": -10936.0,
+    "std_pnl": 0.0,
+    "pnls": [
+      "-10936.0",
+      "-10936.0",
+      "-10936.0",
+      "-10936.0",
+      "-10936.0",
+      "-10936.0",
+      "-10936.0",
+      "-10936.0",
+      "-10936.0",
+      "-10936.0"
+    ],
+    "train_time": 11.297721147537231,
+    "seed": 46
+  },
+  {
+    "config": {
+      "inventory_penalty": 0.0001,
+      "pnl_scale": 5000,
+      "flow_window": 5,
+      "net_arch": [
+        64,
+        64,
+        64
+      ],
+      "learning_rate": 0.00014921220750998982,
+      "n_steps": 512,
+      "batch_size": 256,
+      "n_epochs": 10,
+      "gamma": 0.95,
+      "gae_lambda": 0.99,
+      "clip_range": 0.3,
+      "ent_coef": 0.07841498143156675,
+      "total_timesteps": 100000,
+      "eval_episodes": 10,
+      "product": "MICROCHIP_CIRCLE"
+    },
+    "mean_pnl": 32989.0,
+    "std_pnl": 0.0,
+    "pnls": [
+      "32989.0",
+      "32989.0",
+      "32989.0",
+      "32989.0",
+      "32989.0",
+      "32989.0",
+      "32989.0",
+      "32989.0",
+      "32989.0",
+      "32989.0"
+    ],
+    "train_time": 12.629796266555786,
+    "seed": 47
+  },
+  {
+    "config": {
+      "inventory_penalty": 0.001,
+      "pnl_scale": 100,
+      "flow_window": 50,
+      "net_arch": [
+        64,
+        64,
+        64
+      ],
+      "learning_rate": 8.078704578642028e-05,
+      "n_steps": 1024,
+      "batch_size": 128,
+      "n_epochs": 10,
+      "gamma": 0.99,
+      "gae_lambda": 0.95,
+      "clip_range": 0.3,
+      "ent_coef": 0.0012073062393967945,
+      "total_timesteps": 100000,
+      "eval_episodes": 10,
+      "product": "MICROCHIP_CIRCLE"
+    },
+    "mean_pnl": -14546.0,
+    "std_pnl": 0.0,
+    "pnls": [
+      "-14546.0",
+      "-14546.0",
+      "-14546.0",
+      "-14546.0",
+      "-14546.0",
+      "-14546.0",
+      "-14546.0",
+      "-14546.0",
+      "-14546.0",
+      "-14546.0"
+    ],
+    "train_time": 15.200091123580933,
+    "seed": 48
+  },
+  {
+    "config": {
+      "inventory_penalty": 0.01,
+      "pnl_scale": 1000,
+      "flow_window": 10,
+      "net_arch": [
+        64,
+        64,
+        64
+      ],
+      "learning_rate": 0.0002649071525721106,
+      "n_steps": 1024,
+      "batch_size": 256,
+      "n_epochs": 3,
+      "gamma": 0.995,
+      "gae_lambda": 0.95,
+      "clip_range": 0.1,
+      "ent_coef": 0.002038372861373297,
+      "total_timesteps": 100000,
+      "eval_episodes": 10,
+      "product": "MICROCHIP_CIRCLE"
+    },
+    "mean_pnl": 5548.5,
+    "std_pnl": 0.0,
+    "pnls": [
+      "5548.5",
+      "5548.5",
+      "5548.5",
+      "5548.5",
+      "5548.5",
+      "5548.5",
+      "5548.5",
+      "5548.5",
+      "5548.5",
+      "5548.5"
+    ],
+    "train_time": 10.131531953811646,
+    "seed": 49
+  },
+  {
+    "config": {
+      "inventory_penalty": 0.0001,
+      "pnl_scale": 1000,
+      "flow_window": 50,
+      "net_arch": [
+        16,
+        16
+      ],
+      "learning_rate": 4.4359886842848324e-05,
+      "n_steps": 2048,
+      "batch_size": 256,
+      "n_epochs": 3,
+      "gamma": 0.995,
+      "gae_lambda": 0.9,
+      "clip_range": 0.3,
+      "ent_coef": 0.003563321433688536,
+      "total_timesteps": 100000,
+      "eval_episodes": 10,
+      "product": "MICROCHIP_CIRCLE"
+    },
+    "mean_pnl": 33541.0,
+    "std_pnl": 0.0,
+    "pnls": [
+      33541.0,
+      33541.0,
+      33541.0,
+      33541.0,
+      33541.0,
+      33541.0,
+      33541.0,
+      33541.0,
+      33541.0,
+      33541.0
+    ],
+    "train_time": 8.445992231369019,
+    "seed": 50
+  },
+  {
+    "config": {
+      "inventory_penalty": 0.005,
+      "pnl_scale": 1000,
+      "flow_window": 20,
+      "net_arch": [
+        32,
+        32
+      ],
+      "learning_rate": 0.00024270921205292632,
+      "n_steps": 1024,
+      "batch_size": 64,
+      "n_epochs": 10,
+      "gamma": 0.99,
+      "gae_lambda": 0.9,
+      "clip_range": 0.3,
+      "ent_coef": 0.012983514874381812,
+      "total_timesteps": 100000,
+      "eval_episodes": 10,
+      "product": "MICROCHIP_CIRCLE"
+    },
+    "mean_pnl": 30214.0,
+    "std_pnl": 0.0,
+    "pnls": [
+      "30214.0",
+      "30214.0",
+      "30214.0",
+      "30214.0",
+      "30214.0",
+      "30214.0",
+      "30214.0",
+      "30214.0",
+      "30214.0",
+      "30214.0"
+    ],
+    "train_time": 15.272279024124146,
+    "seed": 51
+  },
+  {
+    "config": {
+      "inventory_penalty": 1e-05,
+      "pnl_scale": 500,
+      "flow_window": 100,
+      "net_arch": [
+        32,
+        32
+      ],
+      "learning_rate": 3.942909741184031e-05,
+      "n_steps": 2048,
+      "batch_size": 512,
+      "n_epochs": 3,
+      "gamma": 0.995,
+      "gae_lambda": 0.95,
+      "clip_range": 0.2,
+      "ent_coef": 0.0026934167263012636,
+      "total_timesteps": 100000,
+      "eval_episodes": 10,
+      "product": "MICROCHIP_CIRCLE"
+    },
+    "mean_pnl": -10697.0,
+    "std_pnl": 0.0,
+    "pnls": [
+      "-10697.0",
+      "-10697.0",
+      "-10697.0",
+      "-10697.0",
+      "-10697.0",
+      "-10697.0",
+      "-10697.0",
+      "-10697.0",
+      "-10697.0",
+      "-10697.0"
+    ],
+    "train_time": 8.260010957717896,
+    "seed": 100
+  },
+  {
+    "config": {
+      "inventory_penalty": 5e-05,
+      "pnl_scale": 1000,
+      "flow_window": 50,
+      "net_arch": [
+        16,
+        16
+      ],
+      "learning_rate": 5.075901980321912e-05,
+      "n_steps": 4096,
+      "batch_size": 256,
+      "n_epochs": 5,
+      "gamma": 0.999,
+      "gae_lambda": 0.9,
+      "clip_range": 0.4,
+      "ent_coef": 0.00017483312398861725,
+      "total_timesteps": 100000,
+      "eval_episodes": 10,
+      "product": "MICROCHIP_CIRCLE"
+    },
+    "mean_pnl": 33585.0,
+    "std_pnl": 0.0,
+    "pnls": [
+      33585.0,
+      33585.0,
+      33585.0,
+      33585.0,
+      33585.0,
+      33585.0,
+      33585.0,
+      33585.0,
+      33585.0,
+      33585.0
+    ],
+    "train_time": 10.089322090148926,
+    "seed": 101
+  },
+  {
+    "config": {
+      "inventory_penalty": 5e-05,
+      "pnl_scale": 2000,
+      "flow_window": 50,
+      "net_arch": [
+        32,
+        32
+      ],
+      "learning_rate": 1.1182038602944216e-05,
+      "n_steps": 4096,
+      "batch_size": 128,
+      "n_epochs": 3,
+      "gamma": 0.995,
+      "gae_lambda": 0.95,
+      "clip_range": 0.4,
+      "ent_coef": 0.003681503734626137,
+      "total_timesteps": 100000,
+      "eval_episodes": 10,
+      "product": "MICROCHIP_CIRCLE"
+    },
+    "mean_pnl": 10184.0,
+    "std_pnl": 0.0,
+    "pnls": [
+      "10184.0",
+      "10184.0",
+      "10184.0",
+      "10184.0",
+      "10184.0",
+      "10184.0",
+      "10184.0",
+      "10184.0",
+      "10184.0",
+      "10184.0"
+    ],
+    "train_time": 10.219228982925415,
+    "seed": 102
+  },
+  {
+    "config": {
+      "inventory_penalty": 5e-05,
+      "pnl_scale": 2000,
+      "flow_window": 100,
+      "net_arch": [
+        32,
+        32
+      ],
+      "learning_rate": 1.4780387574986369e-05,
+      "n_steps": 4096,
+      "batch_size": 512,
+      "n_epochs": 3,
+      "gamma": 0.995,
+      "gae_lambda": 0.95,
+      "clip_range": 0.4,
+      "ent_coef": 0.0007214738351734084,
+      "total_timesteps": 100000,
+      "eval_episodes": 10,
+      "product": "MICROCHIP_CIRCLE"
+    },
+    "mean_pnl": 52477.5,
+    "std_pnl": 0.0,
+    "pnls": [
+      52477.5,
+      52477.5,
+      52477.5,
+      52477.5,
+      52477.5,
+      52477.5,
+      52477.5,
+      52477.5,
+      52477.5,
+      52477.5
+    ],
+    "train_time": 9.807039976119995,
+    "seed": 103
+  },
+  {
+    "config": {
+      "inventory_penalty": 0.0005,
+      "pnl_scale": 2000,
+      "flow_window": 100,
+      "net_arch": [
+        16,
+        16,
+        16
+      ],
+      "learning_rate": 6.580533711881378e-05,
+      "n_steps": 4096,
+      "batch_size": 128,
+      "n_epochs": 3,
+      "gamma": 0.999,
+      "gae_lambda": 0.95,
+      "clip_range": 0.3,
+      "ent_coef": 0.0060173551346804615,
+      "total_timesteps": 100000,
+      "eval_episodes": 10,
+      "product": "MICROCHIP_CIRCLE"
+    },
+    "mean_pnl": -40360.5,
+    "std_pnl": 0.0,
+    "pnls": [
+      "-40360.5",
+      "-40360.5",
+      "-40360.5",
+      "-40360.5",
+      "-40360.5",
+      "-40360.5",
+      "-40360.5",
+      "-40360.5",
+      "-40360.5",
+      "-40360.5"
+    ],
+    "train_time": 9.844393968582153,
+    "seed": 104
+  },
+  {
+    "config": {
+      "inventory_penalty": 1e-05,
+      "pnl_scale": 500,
+      "flow_window": 100,
+      "net_arch": [
+        16,
+        16
+      ],
+      "learning_rate": 2.4605331825137208e-05,
+      "n_steps": 1024,
+      "batch_size": 512,
+      "n_epochs": 3,
+      "gamma": 0.99,
+      "gae_lambda": 0.9,
+      "clip_range": 0.2,
+      "ent_coef": 0.006177459640150484,
+      "total_timesteps": 100000,
+      "eval_episodes": 10,
+      "product": "MICROCHIP_CIRCLE"
+    },
+    "mean_pnl": 26533.0,
+    "std_pnl": 0.0,
+    "pnls": [
+      "26533.0",
+      "26533.0",
+      "26533.0",
+      "26533.0",
+      "26533.0",
+      "26533.0",
+      "26533.0",
+      "26533.0",
+      "26533.0",
+      "26533.0"
+    ],
+    "train_time": 10.319103002548218,
+    "seed": 105
+  },
+  {
+    "config": {
+      "inventory_penalty": 0.0001,
+      "pnl_scale": 2000,
+      "flow_window": 20,
+      "net_arch": [
+        16,
+        16
+      ],
+      "learning_rate": 2.0521956343061124e-05,
+      "n_steps": 4096,
+      "batch_size": 256,
+      "n_epochs": 5,
+      "gamma": 0.99,
+      "gae_lambda": 0.95,
+      "clip_range": 0.2,
+      "ent_coef": 0.003180213493647277,
+      "total_timesteps": 100000,
+      "eval_episodes": 10,
+      "product": "MICROCHIP_CIRCLE"
+    },
+    "mean_pnl": 28702.0,
+    "std_pnl": 0.0,
+    "pnls": [
+      "28702.0",
+      "28702.0",
+      "28702.0",
+      "28702.0",
+      "28702.0",
+      "28702.0",
+      "28702.0",
+      "28702.0",
+      "28702.0",
+      "28702.0"
+    ],
+    "train_time": 8.938874006271362,
+    "seed": 106
+  },
+  {
+    "config": {
+      "inventory_penalty": 0.0005,
+      "pnl_scale": 500,
+      "flow_window": 100,
+      "net_arch": [
+        16,
+        16,
+        16
+      ],
+      "learning_rate": 6.622218067713111e-05,
+      "n_steps": 1024,
+      "batch_size": 256,
+      "n_epochs": 3,
+      "gamma": 0.99,
+      "gae_lambda": 0.95,
+      "clip_range": 0.3,
+      "ent_coef": 0.0007473680916607761,
+      "total_timesteps": 100000,
+      "eval_episodes": 10,
+      "product": "MICROCHIP_CIRCLE"
+    },
+    "mean_pnl": 3740.5,
+    "std_pnl": 0.0,
+    "pnls": [
+      "3740.5",
+      "3740.5",
+      "3740.5",
+      "3740.5",
+      "3740.5",
+      "3740.5",
+      "3740.5",
+      "3740.5",
+      "3740.5",
+      "3740.5"
+    ],
+    "train_time": 8.949892044067383,
+    "seed": 107
+  },
+  {
+    "config": {
+      "inventory_penalty": 5e-05,
+      "pnl_scale": 2000,
+      "flow_window": 100,
+      "net_arch": [
+        16,
+        16,
+        16
+      ],
+      "learning_rate": 4.547707919024236e-05,
+      "n_steps": 2048,
+      "batch_size": 256,
+      "n_epochs": 3,
+      "gamma": 0.995,
+      "gae_lambda": 0.9,
+      "clip_range": 0.3,
+      "ent_coef": 0.00039014398685775705,
+      "total_timesteps": 100000,
+      "eval_episodes": 10,
+      "product": "MICROCHIP_CIRCLE"
+    },
+    "mean_pnl": 47582.0,
+    "std_pnl": 0.0,
+    "pnls": [
+      "47582.0",
+      "47582.0",
+      "47582.0",
+      "47582.0",
+      "47582.0",
+      "47582.0",
+      "47582.0",
+      "47582.0",
+      "47582.0",
+      "47582.0"
+    ],
+    "train_time": 9.377946138381958,
+    "seed": 108
+  },
+  {
+    "config": {
+      "inventory_penalty": 5e-05,
+      "pnl_scale": 2000,
+      "flow_window": 20,
+      "net_arch": [
+        16,
+        16,
+        16
+      ],
+      "learning_rate": 2.4271255888022816e-05,
+      "n_steps": 2048,
+      "batch_size": 256,
+      "n_epochs": 3,
+      "gamma": 0.99,
+      "gae_lambda": 0.95,
+      "clip_range": 0.2,
+      "ent_coef": 0.00022944001842314888,
+      "total_timesteps": 100000,
+      "eval_episodes": 10,
+      "product": "MICROCHIP_CIRCLE"
+    },
+    "mean_pnl": -8950.0,
+    "std_pnl": 0.0,
+    "pnls": [
+      -8950.0,
+      -8950.0,
+      -8950.0,
+      -8950.0,
+      -8950.0,
+      -8950.0,
+      -8950.0,
+      -8950.0,
+      -8950.0,
+      -8950.0
+    ],
+    "train_time": 9.296512126922607,
+    "seed": 109
+  },
+  {
+    "config": {
+      "inventory_penalty": 0.0001,
+      "pnl_scale": 2000,
+      "flow_window": 70,
+      "net_arch": [
+        64,
+        64
+      ],
+      "learning_rate": 1e-05,
+      "n_steps": 2048,
+      "batch_size": 256,
+      "n_epochs": 7,
+      "gamma": 0.999,
+      "gae_lambda": 0.9,
+      "clip_range": 0.3,
+      "ent_coef": 0.0001,
+      "total_timesteps": 100000,
+      "eval_episodes": 10,
+      "product": "MICROCHIP_CIRCLE"
+    },
+    "mean_pnl": 15733.0,
+    "std_pnl": 0.0,
+    "pnls": [
+      "15733.0",
+      "15733.0",
+      "15733.0",
+      "15733.0",
+      "15733.0",
+      "15733.0",
+      "15733.0",
+      "15733.0",
+      "15733.0",
+      "15733.0"
+    ],
+    "train_time": 10.548687219619751,
+    "seed": 200
+  },
+  {
+    "config": {
+      "inventory_penalty": 1e-05,
+      "pnl_scale": 1000,
+      "flow_window": 30,
+      "net_arch": [
+        32,
+        32
+      ],
+      "learning_rate": 3e-05,
+      "n_steps": 4096,
+      "batch_size": 256,
+      "n_epochs": 7,
+      "gamma": 0.995,
+      "gae_lambda": 0.9,
+      "clip_range": 0.4,
+      "ent_coef": 0.0001,
+      "total_timesteps": 100000,
+      "eval_episodes": 10,
+      "product": "MICROCHIP_CIRCLE"
+    },
+    "mean_pnl": 40263.0,
+    "std_pnl": 0.0,
+    "pnls": [
+      40263.0,
+      40263.0,
+      40263.0,
+      40263.0,
+      40263.0,
+      40263.0,
+      40263.0,
+      40263.0,
+      40263.0,
+      40263.0
+    ],
+    "train_time": 9.730089902877808,
+    "seed": 201
+  },
+  {
+    "config": {
+      "inventory_penalty": 1e-05,
+      "pnl_scale": 5000,
+      "flow_window": 70,
+      "net_arch": [
+        32,
+        32,
+        32
+      ],
+      "learning_rate": 5e-06,
+      "n_steps": 4096,
+      "batch_size": 512,
+      "n_epochs": 7,
+      "gamma": 0.999,
+      "gae_lambda": 0.95,
+      "clip_range": 0.4,
+      "ent_coef": 0.001,
+      "total_timesteps": 100000,
+      "eval_episodes": 10,
+      "product": "MICROCHIP_CIRCLE"
+    },
+    "mean_pnl": -59961.0,
+    "std_pnl": 0.0,
+    "pnls": [
+      "-59961.0",
+      "-59961.0",
+      "-59961.0",
+      "-59961.0",
+      "-59961.0",
+      "-59961.0",
+      "-59961.0",
+      "-59961.0",
+      "-59961.0",
+      "-59961.0"
+    ],
+    "train_time": 9.634655952453613,
+    "seed": 202
+  },
+  {
+    "config": {
+      "inventory_penalty": 7e-05,
+      "pnl_scale": 5000,
+      "flow_window": 100,
+      "net_arch": [
+        32,
+        32,
+        32
+      ],
+      "learning_rate": 1e-05,
+      "n_steps": 2048,
+      "batch_size": 512,
+      "n_epochs": 3,
+      "gamma": 0.995,
+      "gae_lambda": 0.95,
+      "clip_range": 0.3,
+      "ent_coef": 0.0001,
+      "total_timesteps": 100000,
+      "eval_episodes": 10,
+      "product": "MICROCHIP_CIRCLE"
+    },
+    "mean_pnl": -68669.0,
+    "std_pnl": 0.0,
+    "pnls": [
+      "-68669.0",
+      "-68669.0",
+      "-68669.0",
+      "-68669.0",
+      "-68669.0",
+      "-68669.0",
+      "-68669.0",
+      "-68669.0",
+      "-68669.0",
+      "-68669.0"
+    ],
+    "train_time": 9.163816928863525,
+    "seed": 203
+  },
+  {
+    "config": {
+      "inventory_penalty": 1e-05,
+      "pnl_scale": 1000,
+      "flow_window": 100,
+      "net_arch": [
+        64,
+        64
+      ],
+      "learning_rate": 1e-05,
+      "n_steps": 2048,
+      "batch_size": 512,
+      "n_epochs": 7,
+      "gamma": 0.99,
+      "gae_lambda": 0.9,
+      "clip_range": 0.2,
+      "ent_coef": 0.001,
+      "total_timesteps": 100000,
+      "eval_episodes": 10,
+      "product": "MICROCHIP_CIRCLE"
+    },
+    "mean_pnl": 17476.0,
+    "std_pnl": 0.0,
+    "pnls": [
+      "17476.0",
+      "17476.0",
+      "17476.0",
+      "17476.0",
+      "17476.0",
+      "17476.0",
+      "17476.0",
+      "17476.0",
+      "17476.0",
+      "17476.0"
+    ],
+    "train_time": 9.773622035980225,
+    "seed": 204
+  },
+  {
+    "config": {
+      "inventory_penalty": 7e-05,
+      "pnl_scale": 1000,
+      "flow_window": 50,
+      "net_arch": [
+        32,
+        32
+      ],
+      "learning_rate": 2e-05,
+      "n_steps": 4096,
+      "batch_size": 512,
+      "n_epochs": 3,
+      "gamma": 0.999,
+      "gae_lambda": 0.9,
+      "clip_range": 0.3,
+      "ent_coef": 0.002,
+      "total_timesteps": 100000,
+      "eval_episodes": 10,
+      "product": "MICROCHIP_CIRCLE"
+    },
+    "mean_pnl": 37693.0,
+    "std_pnl": 0.0,
+    "pnls": [
+      "37693.0",
+      "37693.0",
+      "37693.0",
+      "37693.0",
+      "37693.0",
+      "37693.0",
+      "37693.0",
+      "37693.0",
+      "37693.0",
+      "37693.0"
+    ],
+    "train_time": 9.845680952072144,
+    "seed": 205
+  },
+  {
+    "config": {
+      "inventory_penalty": 7e-05,
+      "pnl_scale": 2000,
+      "flow_window": 30,
+      "net_arch": [
+        64,
+        64
+      ],
+      "learning_rate": 2e-05,
+      "n_steps": 4096,
+      "batch_size": 256,
+      "n_epochs": 7,
+      "gamma": 0.99,
+      "gae_lambda": 0.9,
+      "clip_range": 0.2,
+      "ent_coef": 0.0005,
+      "total_timesteps": 100000,
+      "eval_episodes": 10,
+      "product": "MICROCHIP_CIRCLE"
+    },
+    "mean_pnl": 53278.0,
+    "std_pnl": 0.0,
+    "pnls": [
+      "53278.0",
+      "53278.0",
+      "53278.0",
+      "53278.0",
+      "53278.0",
+      "53278.0",
+      "53278.0",
+      "53278.0",
+      "53278.0",
+      "53278.0"
+    ],
+    "train_time": 11.20522403717041,
+    "seed": 206
+  },
+  {
+    "config": {
+      "inventory_penalty": 1e-05,
+      "pnl_scale": 1000,
+      "flow_window": 70,
+      "net_arch": [
+        64,
+        64
+      ],
+      "learning_rate": 1e-05,
+      "n_steps": 2048,
+      "batch_size": 256,
+      "n_epochs": 3,
+      "gamma": 0.99,
+      "gae_lambda": 0.95,
+      "clip_range": 0.3,
+      "ent_coef": 0.0005,
+      "total_timesteps": 100000,
+      "eval_episodes": 10,
+      "product": "MICROCHIP_CIRCLE"
+    },
+    "mean_pnl": -39217.0,
+    "std_pnl": 0.0,
+    "pnls": [
+      "-39217.0",
+      "-39217.0",
+      "-39217.0",
+      "-39217.0",
+      "-39217.0",
+      "-39217.0",
+      "-39217.0",
+      "-39217.0",
+      "-39217.0",
+      "-39217.0"
+    ],
+    "train_time": 9.774446964263916,
+    "seed": 207
+  },
+  {
+    "config": {
+      "inventory_penalty": 0.0001,
+      "pnl_scale": 5000,
+      "flow_window": 50,
+      "net_arch": [
+        64,
+        64
+      ],
+      "learning_rate": 1e-05,
+      "n_steps": 2048,
+      "batch_size": 512,
+      "n_epochs": 3,
+      "gamma": 0.999,
+      "gae_lambda": 0.95,
+      "clip_range": 0.2,
+      "ent_coef": 0.0001,
+      "total_timesteps": 100000,
+      "eval_episodes": 10,
+      "product": "MICROCHIP_CIRCLE"
+    },
+    "mean_pnl": 39829.5,
+    "std_pnl": 0.0,
+    "pnls": [
+      39829.5,
+      39829.5,
+      39829.5,
+      39829.5,
+      39829.5,
+      39829.5,
+      39829.5,
+      39829.5,
+      39829.5,
+      39829.5
+    ],
+    "train_time": 10.520827770233154,
+    "seed": 208
+  },
+  {
+    "config": {
+      "inventory_penalty": 5e-05,
+      "pnl_scale": 5000,
+      "flow_window": 50,
+      "net_arch": [
+        32,
+        32
+      ],
+      "learning_rate": 3e-05,
+      "n_steps": 4096,
+      "batch_size": 512,
+      "n_epochs": 5,
+      "gamma": 0.999,
+      "gae_lambda": 0.95,
+      "clip_range": 0.3,
+      "ent_coef": 0.002,
+      "total_timesteps": 100000,
+      "eval_episodes": 10,
+      "product": "MICROCHIP_CIRCLE"
+    },
+    "mean_pnl": 28064.0,
+    "std_pnl": 0.0,
+    "pnls": [
+      "28064.0",
+      "28064.0",
+      "28064.0",
+      "28064.0",
+      "28064.0",
+      "28064.0",
+      "28064.0",
+      "28064.0",
+      "28064.0",
+      "28064.0"
+    ],
+    "train_time": 10.02158522605896,
+    "seed": 209
+  },
+  {
+    "config": {
+      "inventory_penalty": 3e-05,
+      "pnl_scale": 1000,
+      "flow_window": 50,
+      "net_arch": [
+        32,
+        32
+      ],
+      "learning_rate": 1.5e-05,
+      "n_steps": 2048,
+      "batch_size": 512,
+      "n_epochs": 5,
+      "gamma": 0.999,
+      "gae_lambda": 0.95,
+      "clip_range": 0.3,
+      "ent_coef": 0.0005,
+      "total_timesteps": 100000,
+      "eval_episodes": 10,
+      "product": "MICROCHIP_CIRCLE"
+    },
+    "mean_pnl": 42068.0,
+    "std_pnl": 0.0,
+    "pnls": [
+      "42068.0",
+      "42068.0",
+      "42068.0",
+      "42068.0",
+      "42068.0",
+      "42068.0",
+      "42068.0",
+      "42068.0",
+      "42068.0",
+      "42068.0"
+    ],
+    "train_time": 8.648284912109375,
+    "seed": 300
+  },
+  {
+    "config": {
+      "inventory_penalty": 7e-05,
+      "pnl_scale": 2000,
+      "flow_window": 100,
+      "net_arch": [
+        32,
+        32
+      ],
+      "learning_rate": 1.5e-05,
+      "n_steps": 4096,
+      "batch_size": 512,
+      "n_epochs": 3,
+      "gamma": 0.995,
+      "gae_lambda": 0.95,
+      "clip_range": 0.3,
+      "ent_coef": 0.0001,
+      "total_timesteps": 100000,
+      "eval_episodes": 10,
+      "product": "MICROCHIP_CIRCLE"
+    },
+    "mean_pnl": -21393.0,
+    "std_pnl": 0.0,
+    "pnls": [
+      "-21393.0",
+      "-21393.0",
+      "-21393.0",
+      "-21393.0",
+      "-21393.0",
+      "-21393.0",
+      "-21393.0",
+      "-21393.0",
+      "-21393.0",
+      "-21393.0"
+    ],
+    "train_time": 8.909345626831055,
+    "seed": 301
+  },
+  {
+    "config": {
+      "inventory_penalty": 5e-05,
+      "pnl_scale": 2000,
+      "flow_window": 100,
+      "net_arch": [
+        32,
+        32,
+        32
+      ],
+      "learning_rate": 1e-05,
+      "n_steps": 4096,
+      "batch_size": 256,
+      "n_epochs": 3,
+      "gamma": 0.995,
+      "gae_lambda": 0.95,
+      "clip_range": 0.3,
+      "ent_coef": 0.0001,
+      "total_timesteps": 100000,
+      "eval_episodes": 10,
+      "product": "MICROCHIP_CIRCLE"
+    },
+    "mean_pnl": -4116.0,
+    "std_pnl": 0.0,
+    "pnls": [
+      "-4116.0",
+      "-4116.0",
+      "-4116.0",
+      "-4116.0",
+      "-4116.0",
+      "-4116.0",
+      "-4116.0",
+      "-4116.0",
+      "-4116.0",
+      "-4116.0"
+    ],
+    "train_time": 10.507402181625366,
+    "seed": 302
+  },
+  {
+    "config": {
+      "inventory_penalty": 7e-05,
+      "pnl_scale": 2000,
+      "flow_window": 100,
+      "net_arch": [
+        32,
+        32
+      ],
+      "learning_rate": 1e-05,
+      "n_steps": 4096,
+      "batch_size": 512,
+      "n_epochs": 3,
+      "gamma": 0.999,
+      "gae_lambda": 0.95,
+      "clip_range": 0.3,
+      "ent_coef": 0.0005,
+      "total_timesteps": 100000,
+      "eval_episodes": 10,
+      "product": "MICROCHIP_CIRCLE"
+    },
+    "mean_pnl": 32520.0,
+    "std_pnl": 0.0,
+    "pnls": [
+      "32520.0",
+      "32520.0",
+      "32520.0",
+      "32520.0",
+      "32520.0",
+      "32520.0",
+      "32520.0",
+      "32520.0",
+      "32520.0",
+      "32520.0"
+    ],
+    "train_time": 8.812593936920166,
+    "seed": 303
+  },
+  {
+    "config": {
+      "inventory_penalty": 3e-05,
+      "pnl_scale": 1000,
+      "flow_window": 50,
+      "net_arch": [
+        32,
+        32
+      ],
+      "learning_rate": 2e-05,
+      "n_steps": 4096,
+      "batch_size": 512,
+      "n_epochs": 3,
+      "gamma": 0.999,
+      "gae_lambda": 0.95,
+      "clip_range": 0.3,
+      "ent_coef": 0.0005,
+      "total_timesteps": 100000,
+      "eval_episodes": 10,
+      "product": "MICROCHIP_CIRCLE"
+    },
+    "mean_pnl": 32561.0,
+    "std_pnl": 0.0,
+    "pnls": [
+      "32561.0",
+      "32561.0",
+      "32561.0",
+      "32561.0",
+      "32561.0",
+      "32561.0",
+      "32561.0",
+      "32561.0",
+      "32561.0",
+      "32561.0"
+    ],
+    "train_time": 8.631622791290283,
+    "seed": 304
+  }
+]

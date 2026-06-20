@@ -1,0 +1,55 @@
+[project]
+name = "prosperity-suite"
+version = "0.1.0"
+description = "Research suite for IMC Prosperity 4 algorithmic trading competition"
+requires-python = ">=3.12"
+dependencies = [
+    "numpy",
+    "pandas",
+    "plotly",
+    "dash",
+    "scipy",
+    "pyyaml",
+    "jsonschema",
+    # Qt dashboard (src/dashboard/qt/) — Frankfurt-style native desktop viewer.
+    # PySide6 is the Qt-Company-backed LGPL binding (cleaner than PyQt6's GPL).
+    # pyqtgraph is the GPU-accelerated plotting widget built for tick-dense
+    # trading viz. On Windows 11 + WSL2, Qt windows open natively via WSLg.
+    "pyqtgraph>=0.13",
+    "PySide6>=6.6",
+]
+
+[project.optional-dependencies]
+dev = [
+    "pytest",
+    "pytest-cov",
+    "ruff",
+    "mypy",
+    "ipython",
+]
+notebook = [
+    "jupyter",
+    "jupyterlab",
+    "matplotlib",
+]
+
+[project.scripts]
+suite = "src.cli:main"
+
+[tool.ruff]
+line-length = 100
+target-version = "py312"
+
+[tool.ruff.lint]
+select = ["E", "F", "I", "W"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["."]
+
+[tool.hatch.build.targets.wheel]
+packages = ["src"]
+
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"

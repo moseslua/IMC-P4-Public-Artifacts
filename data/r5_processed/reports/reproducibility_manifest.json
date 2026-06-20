@@ -1,0 +1,22 @@
+{
+  "git_hash": "1041a0358192ca2de6b36859695460ebd9f0b894",
+  "python_version": "3.11.15 (main, Mar 10 2026, 18:01:34) [Clang 21.1.4 ]",
+  "timestamp": "2026-04-29T21:11:20.337503",
+  "random_seeds": [
+    42,
+    43,
+    44,
+    45,
+    46
+  ],
+  "subsample_sizes": [
+    500,
+    1000,
+    2000,
+    5000,
+    10000
+  ],
+  "adf_p_threshold": 0.01,
+  "engle_granger_p_threshold": 0.01,
+  "rnn_direction_accuracy_gate": 0.55
+}
